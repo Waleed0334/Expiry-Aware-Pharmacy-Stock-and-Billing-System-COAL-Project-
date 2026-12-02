@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2a4e"/>
+      <stop offset="1" stop-color="#0f1b36"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <polyline points="60,270 240,245 420,252 620,205 820,170 1000,120 1140,80" fill="none" stroke="#2dd4a7" stroke-width="3" opacity="0.55"/>
+  <circle cx="110" cy="60" r="7" fill="#2dd4a7" opacity="0.7"/>
+  <circle cx="1090" cy="250" r="9" fill="#f43f5e" opacity="0.6"/>
+  <circle cx="980" cy="48" r="6" fill="#facc15" opacity="0.7"/>
+  <circle cx="190" cy="215" r="5" fill="#f43f5e" opacity="0.6"/>
+  <text x="600" y="120" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="bold" fill="#ffffff">Expiry-Aware Pharmacy System</text>
+  <text x="600" y="172" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#2dd4a7">Stock &amp; Billing in x86 Assembly</text>
+  <text x="600" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#dbe4ff">MASM • Win32 API • Earliest-Expiry-First • Colour-Coded GUI</text>
+  <text x="600" y="265" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9fb0d8">Computer Organization &amp; Assembly Language (COAL) Lab | FAST-NUCES Karachi</text>
+</svg>
